@@ -1,0 +1,11 @@
+.main {
+  display: flex;
+}
+.devgame {
+  width: 82%;
+
+  @include Responsive(tabletL){
+       width: 100%;
+       }
+
+}

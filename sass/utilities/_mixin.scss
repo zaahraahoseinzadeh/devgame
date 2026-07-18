@@ -1,0 +1,68 @@
+@mixin centerizeTag($justify: center, $align: center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin positioncenter() {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+}
+
+@mixin Responsive($breakpoint ){
+
+
+    //!------ 390px---=phone Small
+  @if $breakpoint==phoneS{
+    @media only screen and (max-width:24.375em) {
+      @content;
+    }
+  }
+
+  //!------ 576px---=phone
+  @if $breakpoint==phone{
+    @media only screen and (max-width:36em) {
+      @content;
+    }
+  }
+
+    //!------ 768px---=phone landscape
+  @if $breakpoint==phoneL{
+    @media only screen and (max-width:48em) {
+      @content;
+    }
+  }
+
+    //!------ 992px---=tablet
+  @if $breakpoint==tablet{
+    @media only screen and (max-width:62em) {
+      @content;
+    }
+  }
+
+      //!------ 1200px---=tablet landscape
+  @if $breakpoint==tabletL{
+    @media only screen and (max-width:75em) {
+      @content;
+    }
+  }
+
+        //!------ 1400px---=laptop Small
+  @if $breakpoint==laptopS{
+    @media only screen and (max-width:87.5em) {
+      @content;
+    }
+  }
+
+         //!------ 1800px---=laptop
+  @if $breakpoint==laptop{
+    @media only screen and (max-width:112.5em) {
+      @content;
+    }
+  }
+
+}

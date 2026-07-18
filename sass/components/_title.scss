@@ -1,0 +1,36 @@
+.dev-title {
+  width: 100%;
+  @include centerizeTag(flex-start);
+  gap: 5px;
+  &__textwhite {
+    color: $color-white;
+    font-size: $font-size-title;
+  }
+  &__textpink {
+    color: $color-tertiary;
+    font-size: $font-size-title;
+  }
+
+  &-list {
+    width: 100%;
+    height: 100%;
+    @include centerizeTag(flex-end);
+    gap: 25px;
+    color: $color-white;
+
+       @include Responsive(tablet){
+   display: none;
+  }
+
+    &-btn {
+      font-weight: bold;
+      font-size: $font-size-default;
+      padding-top: 7px;
+
+      &.active {
+        border-top: 2px solid $color-secondary;
+        color: $color-secondary;
+      }
+    }
+  }
+}

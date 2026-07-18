@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+html{
+    font-size: 62.5%;
+
+      @include Responsive(phoneS){
+    font-size: 20%;
+  }
+
+  @include Responsive(phone){
+    font-size: 25%;
+  }
+
+    @include Responsive(phoneL){
+    font-size: 35%;
+  }
+
+    @include Responsive(tablet){
+    font-size: 50%;
+  }
+
+     @include Responsive(tabletL){
+    font-size: 56.5%;
+  }
+}
+
+li,
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+body {
+  background-color: $color-bg;
+  font-family: $font-poppins;
+  font-weight: 500;
+}

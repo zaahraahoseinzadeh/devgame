@@ -1,0 +1,92 @@
+.footer {
+  width: 100%;
+  margin-top: 2.5rem;
+  background-color: $color-primary;
+  &__content {
+    width: 80%;
+    height: 20rem;
+    margin: 0 auto;
+    @include centerizeTag(space-between);
+
+      @include Responsive(laptopS){
+   width: 90%;
+  }
+
+    &-logo {
+      margin-top: 2rem;
+      @include centerizeTag();
+      flex-direction: column;
+      gap: 1.5rem;
+      &-pic {
+        width: 15rem;
+
+   @include Responsive(phone){
+   display: none;
+  }
+      }
+      &-text {
+        color: $color-white;
+        font-weight: bold;
+      }
+    }
+    &-info {
+      @include centerizeTag(space-between);
+      gap: 2.5rem;
+
+     @include Responsive(phoneL){
+      display: none;
+  }
+
+      &-list {
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: #828282;
+      }
+    }
+    &-lists {
+      @include centerizeTag(space-between);
+      gap: 2rem;
+    }
+    &-list {
+      width: 4.5rem;
+      height: 4.5rem;
+      border-radius: 0.4rem;
+      background-color: $color-bg;
+      box-shadow: 0 0 1rem rgba(255, 255, 255, 0.2);
+      @include centerizeTag();
+
+      &:hover {
+        transform: translateY(-0.5rem);
+        .footer__content-icon {
+          transform: rotatey(360deg);
+        }
+        .footer__content-icon--1 {
+          color: red;
+        }
+        .footer__content-icon--2 {
+          color: $color-secondary;
+        }
+        .footer__content-icon--3 {
+          color: rgb(56, 207, 56);
+        }
+      }
+    }
+    &-icon {
+      color: $color-white;
+      font-size: 2rem;
+      transition: all 0.5s ease-in;
+    }
+
+    &-copyright {
+      &-text {
+        color: #828282;
+        font-size: 1.2rem;
+
+         @include Responsive(tabletL){
+         display: none;
+  }
+
+      }
+    }
+  }
+}

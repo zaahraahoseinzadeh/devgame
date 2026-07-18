@@ -1,0 +1,67 @@
+.sidebarmeno{
+    background-color: $color-primary;
+    width: 25vw;
+    height: 40vh;
+    position: fixed;
+    top: 0;
+    left:  -47.4rem;
+    box-shadow: -0.5rem 0 1rem rgba($color: #2c6af0, $alpha: 1.0);
+    z-index: 1;
+   
+     @include Responsive(tablet){
+       height: 45vh;
+       }
+
+        @include Responsive(phoneL){
+       width: 40vw;
+       }
+
+    &__items{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+    }
+
+    &__closing{
+        display: flex;
+        justify-content: end;
+        margin-top: 1rem;
+        margin-right: 2rem;
+        font-size: 3rem;
+        color: $color-white;
+        transition: all 0.4s ease-in;
+
+        &:hover{
+            color: $color-red;
+        }
+    }
+
+    &__item{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 5rem;
+        color: $color-white;
+
+          @include Responsive(phoneS){
+       display: none;
+       }
+     
+        &--2{
+            display: flex;
+            align-items: start;
+            font-size: 2.7rem;
+            color: $color-secondary;
+            margin-top: 2rem;
+            margin-left: 2.5rem;
+               transition: all 0.4s ease-in;
+          gap: 1rem;
+        
+        &:hover{
+            color: $color-tertiary;
+        }
+
+        }
+    }
+}

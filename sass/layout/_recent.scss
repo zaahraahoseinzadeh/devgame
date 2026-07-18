@@ -1,0 +1,487 @@
+.recent {
+  width: 100%;
+
+
+       @include Responsive(laptop){
+   margin-left: 1rem;
+  }
+
+
+  margin-top: 5rem;
+  &__content {
+    width: $width-default;
+
+       @include Responsive(laptop){
+   width: 90%;
+  }
+
+    @include Responsive(laptopS){
+   width: 100%;
+  }
+
+    margin: 0 auto;
+    &-main {
+      width: 100%;
+
+      @include centerizeTag(space-between);
+      margin-top: 3rem;
+    }
+
+    &-left {
+      width: 73%;
+
+   @include Responsive(tablet){
+   width: 78%;
+  }
+
+    @include Responsive(phoneL){
+   width: 100%;
+  }
+    }
+    &-right {
+      width: 25%;
+      background-color: $color-primary;
+      border-radius: 0.8rem;
+      padding: 2.5rem;
+
+     @include Responsive(tablet){
+     margin-left: 1.5rem;
+  }
+
+     @include Responsive(phoneL){
+     display: none;
+  }
+    }
+  }
+
+  //! Battle Style Start
+  &__battle {
+    width: 100%;
+    background-color: $color-primary;
+    padding: 2.5rem;
+    border-radius: 0.8rem;
+    @include centerizeTag(space-between);
+
+  @include Responsive(tabletL){
+   flex-direction: column;
+   justify-content: center;
+   gap: 1rem;
+  }
+
+    &-left {
+      width: 60%;
+      height: 100%;
+
+     @include Responsive(tabletL){
+     width: 100%;
+  }
+
+    }
+    &-title {
+      color: $color-white;
+      margin-bottom: 0.5rem;
+    }
+    &-text {
+      font-size: 1.3rem;
+      color: #09cf09;
+      font-weight: bold;
+    }
+    &-teams {
+      width: 100%;
+      height: 65%;
+      @include centerizeTag(space-between);
+      margin-top: 1rem;
+
+   @include Responsive(phone){
+   display: none
+  }
+    }
+    &-team {
+      @include centerizeTag(space-between);
+      flex-direction: column;
+    }
+
+    &-sword {
+      width: 4rem;
+    }
+
+    &-flag {
+      width: 11rem;
+      height: 11rem;
+      border-radius: 100%;
+      background-image: conic-gradient(#ff2b28 25%, #e73bf3 0);
+      @include centerizeTag();
+      box-shadow: 0 0 2rem #8383ff;
+      &--2 {
+        width: 16rem;
+        height: 16rem;
+        background-image: conic-gradient(red 25%, blue 0);
+      }
+      &--3 {
+        background-image: conic-gradient(#eca819 25%, blue 0);
+      }
+    }
+    &-circle {
+      width: 95%;
+      height: 95%;
+      border-radius: 100%;
+      background: radial-gradient(circle, #9c091c 0, #e31c3b 50%, #323676 100%);
+      @include centerizeTag();
+      &--2 {
+        background: radial-gradient(
+          circle,
+          #0658c6 0,
+          #0c678a 50%,
+          #000307 100%
+        );
+      }
+      &--3 {
+        background: radial-gradient(
+          circle,
+          #eca819 0,
+          #eca819 50%,
+          #000307 100%
+        );
+      }
+    }
+    &-img {
+      width: 50%;
+      object-fit: cover;
+    }
+
+    &-info {
+      text-align: center;
+      margin-top: 3rem;
+    }
+    &-name {
+      display: block;
+      color: $color-white;
+      font-weight: bold;
+    }
+    &-count {
+      color: $color-subtitle;
+      font-size: 1.2rem;
+    }
+
+    &-cover {
+      width: 100%;
+      height: 1.5rem;
+      background-color: $color-bg;
+      border-radius: 3rem;
+      margin-top: 3.5rem;
+    }
+    &-percented {
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(120deg, yellow 0%, #e4ec7f 50%, #ffffb7 70%);
+      border-radius: 3rem;
+      @include centerizeTag();
+      font-size: $font-size-sm;
+      font-weight: bold;
+    }
+
+    &-right {
+      width: 35%;
+      height: 100%;
+
+     @include Responsive(tabletL){
+    width: 90%;
+    margin-top: 1.5rem;
+  }
+
+    }
+    &-group {
+      width: 100%;
+      height: 100%;
+    }
+    &-head {
+      width: 100%;
+      height: 3.5rem;
+      @include centerizeTag(space-between);
+      color: $color-white;
+      margin-bottom: 1.2rem;
+      &-text {
+        width: 75%;
+        height: 100%;
+        background-color: $color-secondary;
+        border-radius: 0.4rem;
+        @include centerizeTag();
+      }
+
+      &-icon {
+        width: 10%;
+        height: 100%;
+        background-color: $color-secondary;
+        border-radius: 0.4rem;
+        @include centerizeTag();
+      }
+    }
+
+    &-items {
+      width: 100%;
+      border-radius: 0.4rem;
+    }
+    &-item {
+      width: 100%;
+      height: 4.5rem;
+      padding: 1rem 0.8rem;
+      background-color: $color-bg;
+      @include centerizeTag(space-between);
+      margin-bottom: 0.5rem;
+      transition: all 0.2s ease-in;
+
+      &.active {
+        background-color: $color-red;
+
+        .recent__battle-king-num,
+        .recent__battle-score-rate {
+          background-color: $color-red-dark;
+        }
+      }
+      &:hover {
+        background-color: $color-red;
+        cursor: pointer;
+
+        .recent__battle-king-num,
+        .recent__battle-score-rate {
+          background-color: $color-red-dark;
+        }
+      }
+    }
+    &-king {
+      @include centerizeTag();
+      gap: 0.8rem;
+      &-num {
+        width: 3rem;
+        padding: 0.5rem;
+        background-color: $color-primary;
+        color: $color-white;
+        font-size: 1.2rem;
+        border-radius: 0.4rem;
+        @include centerizeTag();
+      }
+      &-img {
+        width: 1.5rem;
+        height: 2rem;
+        object-fit: cover;
+      }
+      &-text {
+        color: $color-white;
+      }
+    }
+    &-score {
+      @include centerizeTag();
+      gap: 0.8rem;
+      font-size: 1.2rem;
+      color: $color-white;
+
+      &-img {
+        width: 2rem;
+        object-fit: cover;
+      }
+      &-rate {
+        width: 3rem;
+        padding: 0.5rem;
+        border-radius: 0.4rem;
+        background-color: $color-primary;
+        @include centerizeTag();
+      }
+    }
+  }
+
+  //! info Style Start
+  &__info {
+    width: 100%;
+    margin-top: 1.5rem;
+    &-item {
+      background-color: $color-primary;
+      @include centerizeTag(space-between);
+      padding: 1.5rem;
+      border-radius: 0.8rem;
+      margin-top: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    &-game {
+      @include centerizeTag();
+      gap: 1rem;
+    }
+    &-img {
+    }
+    &-pic {
+      width: 8rem;
+    }
+    &-name {
+      @include centerizeTag(center, flex-start);
+      flex-direction: column;
+      &-1 {
+        color: $color-white;
+        font-size: 1.6rem;
+      }
+      &-2 {
+        color: $color-subtitle;
+        font-size: 1.2rem;
+      }
+    }
+
+    &-time {
+      @include centerizeTag();
+      flex-direction: column;
+      gap: 0.5rem;
+      position: relative;
+
+@include Responsive(tabletL){
+   display: none;
+  }
+
+      &::before {
+        content: "";
+        width: 0.2rem;
+        height: 8rem;
+        background-color: #979797;
+        position: absolute;
+        left: -5.6rem;
+        transform: rotate(27deg);
+        opacity: 0.3;
+        
+      }
+      &-1 {
+        color: $color-white;
+      }
+      &-2 {
+        color: $color-subtitle;
+        font-size: 1.6rem;
+      }
+    }
+
+    &-precent {
+      width: 7.5rem;
+
+      &-cover {
+        width: 15rem;
+        height: 100%;
+        clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+        background: linear-gradient(
+          111deg,
+          #7e30a0 0,
+          #7e30a0 28%,
+          #d338f8 28%,
+          #d338f8 100%
+        );
+        position: absolute;
+        top: 0;
+        right: 0;
+        @include centerizeTag();
+
+        &-bg2 {
+          background: linear-gradient(
+            111deg,
+            #74aef3b5 0,
+            #74aef3b5 28%,
+            #2f90fb 28%,
+            #2f90fb 100%
+          );
+        }
+
+        &-text {
+          color: $color-white;
+          font-size: 2.5rem;
+          font-family: $font-rubik;
+        }
+      }
+    }
+
+    &-more {
+      width: 100%;
+      padding: 1.5rem;
+      background-color: $color-secondary;
+      border-radius: 0.8rem;
+      margin-top: 1rem;
+      &-btn {
+        @include centerizeTag();
+        width: 100%;
+        color: $color-white;
+      }
+    }
+  }
+
+  //! Closing Style Start
+  &__closing {
+    width: 100%;
+    height: 100%;
+    &-title {
+      &-head {
+        display: block;
+        font-weight: bold;
+        color: $color-white;
+      }
+      &-text {
+        font-size: 1.2rem;
+        color: $color-green-light;
+      }
+    }
+
+    &-item {
+      width: 100%;
+      margin-top: 3.5rem;
+      @include centerizeTag(space-between);
+
+    @include Responsive(tabletL){
+   flex-direction: column;
+   justify-content: center;
+   gap: 1rem;
+  }
+    }
+    &-result {
+      font-size: 2.3rem;
+      font-family: $font-rubik;
+      font-weight: bold;
+      color: $color-white;
+    }
+    &-details {
+      @include centerizeTag(space-between);
+      padding-top: 2rem;
+    }
+    &-names {
+      @include centerizeTag();
+      flex-direction: column;
+
+     @include Responsive(tablet){
+     display: none;
+  }
+
+    }
+    &-name {
+      font-size: 2rem;
+      color: $color-white;
+      font-weight: bold;
+    }
+    &-text {
+      font-size: 1.4rem;
+      color: $color-subtitle;
+    }
+    &-btn {
+      width: 100%;
+      height: 4rem;
+      background: linear-gradient(
+        to right,
+        #bf953f,
+        #fcf6ba,
+        #b38728,
+        #fbf5b7,
+        #aa771c
+      );
+      border-radius: 0.3rem;
+      margin-top: 2.5rem;
+      font-weight: bold;
+      @include centerizeTag();
+      transition: all 1.1s ease;
+
+      &:hover {
+        background: linear-gradient(to right, #facd7b, #fceabb, #e0bd7c);
+        cursor: pointer;
+        letter-spacing: 0.2rem;
+      }
+    }
+  }
+}
